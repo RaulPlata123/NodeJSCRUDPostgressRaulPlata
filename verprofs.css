@@ -1,0 +1,222 @@
+body{
+background-color: black;
+}
+
+.fondoLogin{
+
+    background-image: url('imagenesProyecto/WallpaperBlur.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.BarraSuperior{
+    font-family: 'Open Sans', sans-serif;
+
+    background: 
+    linear-gradient(to bottom,  rgba(31, 30, 30,1), rgba(31,30,30,0.9));
+    border-bottom: 1px solid rgb(54, 69, 79);
+    box-shadow: 5px 15px 5px rgb(13, 8, 8),-5px -5px 5px rgb(13, 8, 8);
+
+    width: 100vw;
+    height: 50px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.BarraSuperior a{
+    padding-left: 25px;
+    padding-right: 25px;
+    color: whitesmoke;
+    text-decoration: none;
+
+}
+
+.BarraSuperior a i {
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-top: 0px;
+}
+
+button{
+    background-color: rgba(13, 8, 8,0.75);
+    color: whitesmoke;
+
+    padding: 12px 18px;
+    margin-right: 20px;
+
+    border: 1px solid rgb(54, 69, 79);
+    box-shadow: 3px 3px 3px rgb(13, 8, 8),-3px -3px 3px rgb(13, 8, 8); 
+    border-radius: 10px;
+
+    font-weight: bold;
+    font-size: 14px;
+
+    width: 160px;
+    height: 50px;
+
+    cursor: pointer;
+
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+.recuadroEdit{
+
+    background: 
+    linear-gradient(to bottom,  rgba(31, 30, 30,0.9), rgba(31,30,30,0.7));
+    border: 1px solid rgb(54, 69, 79);
+    box-shadow: 5px 15px 5px rgb(13, 8, 8),-5px -5px 5px rgb(13, 8, 8); 
+
+    padding: 20px;
+
+    margin-top: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+
+    color: whitesmoke;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    font-weight: lighter;
+
+    width: 90vw;
+    border-radius:50px;
+}
+
+.dataCont{
+    display: flex;
+    flex-direction: row;
+    margin: 30px;
+    margin-top: 0px;
+
+}
+
+.datos{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+
+    margin: 10px;
+    margin-top: 0px;
+
+}
+
+ li {
+    background-color: rgba(0, 0, 0, 0);
+
+    border: 2px solid whitesmoke;
+    padding: 4px 4px;
+
+    width: 80px;
+
+    font-size: 12px;
+
+    transition: border-color 0.3s;
+    color: whitesmoke;
+
+    list-style-type: none;
+}
+
+ libg {
+    background-color: rgba(0, 0, 0, 0);
+
+    border: 2px solid whitesmoke;
+    padding: 4px 4px;
+
+    width: 180px;
+
+    margin: 0px;
+
+    font-size: 12px;
+
+    transition: border-color 0.3s;
+    color: whitesmoke;
+
+    list-style-type: none;
+}
+
+ lism {
+    background-color: rgba(0, 0, 0, 0);
+
+    border: 2px solid whitesmoke;
+    padding: 4px 4px;
+
+    width: 40px;
+
+
+    margin: 0px;
+
+    font-size: 12px;
+
+    transition: border-color 0.3s;
+    color: whitesmoke;
+
+    list-style-type: none;
+}
+
+ lim {
+    background-color: rgba(0, 0, 0, 0);
+
+    border: 2px solid whitesmoke;
+    padding: 4px 4px;
+
+    width: 80px;
+
+
+    margin: 0px;
+
+    font-size: 12px;
+
+    transition: border-color 0.3s;
+    color: whitesmoke;
+
+    list-style-type: none;
+}
+
+lis{
+    display: flex;
+    flex-direction: row;
+}
+
+.titulo{
+    font-weight:bolder;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+.btnRow{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+ul{
+      list-style: none;
+      margin-right: 40px;
+}
+
+.salir{
+    margin-top: 20px;
+}

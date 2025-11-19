@@ -1,0 +1,38 @@
+.body{
+
+}
+
+.fondoLogin{
+
+    background-image: url('imagenesProyecto/FondoLogin.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 60vh;
+    width: 60vw;
+    border-radius:50px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.recuadroLogin{
+    background-color: black;
+        background: 
+        linear-gradient(to bottom,  rgba(0,0,0,0.1), rgba(0,0,0,.6));
+
+    padding: 3vw;
+    margin-right: 30vw;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: whitesmoke;
+    font-family: 'Times New Roman', Times, serif ;
+}

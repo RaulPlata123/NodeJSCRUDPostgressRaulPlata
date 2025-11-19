@@ -1,0 +1,238 @@
+body{
+background-color: black;
+}
+
+.fondoLogin{
+
+    background-image: url('imagenesProyecto/WallpaperBlur.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+.BarraSuperior{
+    font-family: 'Open Sans', sans-serif;
+
+    background: 
+    linear-gradient(to bottom,  rgba(31, 30, 30,1), rgba(31,30,30,0.9));
+    border-bottom: 1px solid rgb(54, 69, 79);
+    box-shadow: 5px 15px 5px rgb(13, 8, 8),-5px -5px 5px rgb(13, 8, 8);
+
+    width: 100vw;
+    height: 50px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+}
+.BarraSuperior a{
+    padding-left: 25px;
+    padding-right: 25px;
+    color: whitesmoke;
+    text-decoration: none;
+
+}
+
+.BarraSuperior a i {
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-top: 0px;
+}
+
+.Texto{
+margin-top: 10vh;
+display: flex;
+align-items:center ;
+justify-content: center;
+font-size: 64px;
+color: whitesmoke;
+font-weight: bolder;
+font-family: 'Open Sans', sans-serif;
+}
+
+button{
+    background-color: rgba(13, 8, 8,0.75);
+    color: whitesmoke;
+
+    padding: 12px 18px;
+    margin-right: 20px;
+
+    border: 1px solid rgb(54, 69, 79);
+    box-shadow: 3px 3px 3px rgb(13, 8, 8),-3px -3px 3px rgb(13, 8, 8); 
+    border-radius: 10px;
+
+    font-weight: bold;
+    font-size: 14px;
+
+    width: 160px;
+    height: 50px;
+
+    cursor: pointer;
+
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+
+.conTarjetas{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.Tarjeta{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 300px;
+    height: 400px;
+
+    margin: 30px 50px 0px 50px;
+
+    background: 
+    linear-gradient(to bottom,  rgba(31, 30, 30,0.9), rgba(31,30,30,0.7));
+    border: 1px solid rgb(54, 69, 79);
+    box-shadow: 5px 15px 5px rgb(13, 8, 8),-5px -5px 5px rgb(13, 8, 8); 
+}
+
+.Tarjeta2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 550px;
+    height: 400px;
+
+    margin: 30px 50px 0px 50px;
+
+    background: 
+    linear-gradient(to bottom,  rgba(31, 30, 30,0.9), rgba(31,30,30,0.7));
+    border: 1px solid rgb(54, 69, 79);
+    box-shadow: 5px 15px 5px rgb(13, 8, 8),-5px -5px 5px rgb(13, 8, 8); 
+}
+
+.btnRow{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    margin:  20px;
+}
+
+i{
+    color: whitesmoke;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+.fa-user-graduate{
+    margin-top:40px;
+}
+.fa-chalkboard-teacher{
+    margin-top: 40px;
+}
+.tituloTarjeta{
+    color: whitesmoke;
+    font-family:'Open Sans', sans-serif;
+}
+
+.fa-book{
+    margin-top: 40px;
+}
+
+ li {
+    background-color: rgba(0, 0, 0, 0);
+
+    border: 2px solid whitesmoke;
+    padding: 4px 4px;
+
+    width: 80px;
+
+    font-size: 12px;
+
+    transition: border-color 0.3s;
+    color: whitesmoke;
+
+    list-style-type: none;
+}
+
+ libg {
+    background-color: rgba(0, 0, 0, 0);
+
+    border: 2px solid whitesmoke;
+    padding: 4px 4px;
+
+    width: 180px;
+
+    margin: 0px;
+
+    font-size: 12px;
+
+    transition: border-color 0.3s;
+    color: whitesmoke;
+
+    list-style-type: none;
+}
+
+ lism {
+    background-color: rgba(0, 0, 0, 0);
+
+    border: 2px solid whitesmoke;
+    padding: 4px 4px;
+
+    width: 40px;
+
+
+    margin: 0px;
+
+    font-size: 12px;
+
+    transition: border-color 0.3s;
+    color: whitesmoke;
+
+    list-style-type: none;
+}
+
+ lim {
+    background-color: rgba(0, 0, 0, 0);
+
+    border: 2px solid whitesmoke;
+    padding: 4px 4px;
+
+    width: 80px;
+
+
+    margin: 0px;
+
+    font-size: 12px;
+
+    transition: border-color 0.3s;
+    color: whitesmoke;
+
+    list-style-type: none;
+}
+
+lis{
+    display: flex;
+    flex-direction: row;
+}
+
+ul{
+      list-style: none;
+      margin-right: 40px;
+}

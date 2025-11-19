@@ -1,0 +1,126 @@
+body{
+background-color: black;
+}
+
+.fondoLogin{
+
+    background-image: url('imagenesProyecto/WallpaperBlur.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.recuadroLogin{
+
+    background: 
+    linear-gradient(to bottom,  rgba(31, 30, 30,0.9), rgba(31,30,30,0.7));
+    border: 1px solid rgb(54, 69, 79);
+    box-shadow: 5px 15px 5px rgb(13, 8, 8),-5px -5px 5px rgb(13, 8, 8); 
+
+    padding: 3vw;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: whitesmoke;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    font-weight: lighter;
+
+    height: 350px;
+    width: 300px;
+    
+    border-radius:50px;
+}
+
+.IniciarSesion{
+    font-weight:bolder;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.IngreseDatos{
+    font-weight:bolder;
+    color: whitesmoke;
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+    border-bottom: 2px solid whitesmoke;
+
+    padding: 4px 4px;
+    width: 250px;
+    margin-bottom: 30px;
+
+    font-size: 14px;
+    outline: none;
+
+    transition: border-color 0.3s;
+    color: whitesmoke;
+}
+
+input::placeholder{
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 300;
+    color: lightgrey;
+
+    padding-left: 15px;
+}
+
+button{
+    background-color: rgba(13, 8, 8,0.75);
+    color: whitesmoke;
+
+    padding: 12px 24px;
+    margin-top: 20px;
+
+    border: 1px solid rgb(54, 69, 79);
+    box-shadow: 3px 3px 3px rgb(13, 8, 8),-3px -3px 3px rgb(13, 8, 8); 
+    border-radius: 10px;
+
+    font-weight: bold;
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+.RegistrarseTexto{
+    color: whitesmoke;
+    margin-top: 15px;
+}
+
+a{
+        color: whitesmoke;
+        font-weight: bold;
+}
+
+

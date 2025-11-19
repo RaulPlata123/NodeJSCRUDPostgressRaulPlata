@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="edit.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>Menut</title>
+</head>
+<body>
+        <div class="fondoLogin">
+            <nav class="BarraSuperior">
+                <div class="iconos">
+                    <a href="Index.html"><i class="fas fa-door-open"></i> Salir</a>
+                    <a href="LandinAdmin.html"><i class="fas fa-crown"></i> <span id="perfil"> Admin </span></a>
+                    <a href="alumnosEdit.html"><i class="fas fa-user-graduate"></i> Alumnos</a>
+                    <a href="profesoresEdit.html"><i class="fas fa-chalkboard-teacher"></i> Profesores</a>
+                    <a href="librosedit.html"><i class="fas fa-book"></i> Libros</a>
+                </div>
+            </nav>
+
+        <div class="recuadroEdit">
+            <div class="titulo"> Registro de profesores</div>
+            <div class="IngreseDatos"> Ingrese los datos solicitados</div>
+            <form action= "/profesorpp" method="POST">
+                <div class="dataCont">
+                    <div class="datos">
+                        <h2>Datos obligatorios</h2>
+                        <input type="text" id="codigo" name="codigo" placeholder="Codigo de profesor" required>
+                        <input type="text" id="nombrePila" name="nombrePila" placeholder="Nombre" required>
+                        <input type="text" id="apellidoP" name="apellidoP" placeholder="Apellido paterno" required>
+                        <input type="text" id="apellidoM" name="apellidoM" placeholder="Apellido materno"> 
+                        <input type="text" id="correo" name="correo" placeholder="Correo electronico" required>
+                        <input type="text" id="departamento" name="departamento" placeholder="Departamento" required>                     
+                    </div>
+                    <div class="datos">
+                        <h2>Datos adicionales</h2>
+                        <input type="text" id="direccion" name="direccion" placeholder="Calle" required>
+                        <input type="text" id="colonia" name="colonia" placeholder="Colonia" required>
+                        <input type="text" id="codigop" name="codigop" placeholder="Codigo postal" required>
+                        <input type="text" id="telefono" name="telefono" placeholder="Numero telefonico" required>
+                        <input type="text" id="genero" name="genero" placeholder="Genero" required>
+                        <input type="text" id="fechaNacimiento" name="fechaNacimiento" placeholder="Fecha de nacimiento">    
+                    </div>
+                </div>
+                <div class="btnRow">
+                            <button type="submit" >Registrar profesor</button>
+                </div>
+            </form>
+                <a href="LandinAdmin.html">
+                    <button class="salir">Regresar</button>
+                </a>
+        </div>
+
+</body>
+</html>

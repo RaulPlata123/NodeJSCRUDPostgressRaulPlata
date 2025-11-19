@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Menu.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>Menut</title>
+</head>
+<body>
+        <div class="fondoLogin">
+            <nav class="BarraSuperior">
+                <div class="iconos">
+                    <a href="Index.html"><i class="fas fa-door-open"></i> Salir</a>
+                    <a href="productos.html"><i class="fas fa-user"></i> <span id="perfil"> Blas </span></a>
+                    <a href="prestamosEdit.html"><i class = "fas fa-shopping-cart"></i> Prestamos</a>
+                </div>
+            </nav>
+
+            <div class="Texto"> Bienvenido al sitio web de la biblioteca!</div>
+            <div class="conTarjetas">
+                <div class="Tarjeta">
+                    <i class="fas fa-shopping-cart fa-3x" ></i>
+                    <h2 class="tituloTarjeta"> Prestamos</h2>
+                    <div class="btnRow">
+                        <a href="prestamosEdit.html">
+                            <button class="btnTarjeta"> Prestamo de libros</button>
+                        </a>
+                        <i class="fas fa-money-check fa-2x"></i>
+                    </div>
+                    <div class="btnRow">
+                        <a href="prestamosver.html">
+                            <button class="btnTarjeta"> Ver prestamos</button>   
+                        </a>
+                        <i class="fas fa-eye fa-2x"></i>
+                    </div>
+                </div>
+                <div class="Tarjeta2">
+                    <h2 class="tituloTarjeta"> Adeudos</h2>
+                    <div class="ContAdeudo" id="ContAdeudo">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="landingPage.js"></script>
+</body>
+</html>

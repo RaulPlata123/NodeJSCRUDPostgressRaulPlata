@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="edit.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>Menut</title>
+</head>
+<body>
+        <div class="fondoLogin">
+            <nav class="BarraSuperior">
+                <div class="iconos">
+                    <a href="Index.html"><i class="fas fa-door-open"></i> Salir</a>
+                    <a href="LandinAdmin.html"><i class="fas fa-crown"></i> <span id="perfil"> Admin </span></a>
+                    <a href="alumnosEdit.html"><i class="fas fa-user-graduate"></i> Alumnos</a>
+                    <a href="profesoresEdit.html"><i class="fas fa-chalkboard-teacher"></i> Profesores</a>
+                    <a href="librosedit.html"><i class="fas fa-book"></i> Libros</a>
+                </div>
+            </nav>
+
+        <div class="recuadroEdit">
+            <div class="titulo"> Registro de libros</div>
+            <div class="IngreseDatos"> Ingrese los datos solicitados</div>
+            <form action= "/libropp" method="POST">
+                <div class="dataCont">
+                    <div class="datos">
+                        <h2>Datos obligatorios</h2>
+                        <input type="text" id="isbn" name="isbn" placeholder="ISBN" required>
+                        <input type="text" id="titulo" name="titulo" placeholder="Titulo" required>
+                        <input type="text" id="autor" name="autor" placeholder="Autor" required>
+                        <input type="text" id="editorial" name="editorial" placeholder="Editorial"> 
+                        <input type="text" id="aniopublicacion" name="aniopublicacion" placeholder="Fecha de publicacion" required>
+                        <input type="text" id="numejemplar" name="numejemplar" placeholder="Numero de ejemplar" required>                     
+                    </div>
+                </div>
+                <div class="btnRow">
+                            <button type="submit" >Registrar libro</button>
+                </div>
+            </form>
+                <a href="LandinAdmin.html">
+                    <button class="salir">Regresar</button>
+                </a>
+        </div>
+
+</body>
+</html>

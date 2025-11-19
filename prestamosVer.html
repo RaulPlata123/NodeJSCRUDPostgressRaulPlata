@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="verprestamos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>Menut</title>
+</head>
+<body>
+        <div class="fondoLogin">
+            <nav class="BarraSuperior">
+                <div class="iconos">
+                    <a href="Index.html"><i class="fas fa-door-open"></i> Salir</a>
+                    <a href="LandinUser.html"><i class="fas fa-user"></i> <span id="perfil"> Blas </span></a>
+                    <a href="prestamosEdit.html"><i class = "fas fa-shopping-cart"></i> Prestamos</a>
+                </div>
+            </nav>
+
+        <div class="recuadroEdit">
+            <div class="titulo">Enviar alerta por correo</div>
+                        <form action = "https://formsubmit.co/raul.plata6597@alumnos.udg.mx" method="POST" id="enviar">
+                <div class="dataCont">
+                    <div class="datos">
+                        <h2>Datos del solicitante</h2>
+                        <input type="hidden" name="_subject" value="Recibo de prestamo">
+                        <input type="hidden" name="_autoresponse" value="Se ha efectuado su prestamo de libro">  
+                        <label for="Codigo_del_solicitante">Codigo del solicitante</label>
+                        <input type="text" id="Codigo_del_solicitante" name="Codigo_del_solicitante" placeholder="Codigo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+                        <label for="apellidop">Apellido paterno</label>
+                        <input type="text" id="apellidop" name="apellidop" placeholder="Apellido paterno" required>
+                        <label for="apellidom">Apellido materno</label>
+                        <input type="text" id="apellidom" name="apellidom" placeholder="Apellido materno"> 
+                        <label for="correo">Correo</label>
+                        <input type="email" name="email" placeholder="Correo">
+                        <label for="multa">Multa </label>
+                        <input type="multa" name="multa" placeholder="$0">
+
+                    </div>
+                    <div class="datos">
+                        <h2>Datos del libro</h2>
+                        <label for="fecha_prestamo"> Fecha de prestamo</label>
+                        <input type="text" id="fecha_prestamo" name="fecha_prestamo" placeholder="Fecha de prestamo" required>
+                        <label for="fecha_limite_entrega">Fecha limite de entrega</label>
+                        <input type="text" id="fecha_limite_entrega" name="fecha_limite_entrega" placeholder="Fecha limite de entrega" required>
+                        <label for="id_libro"> ISBN</label>
+                        <input type="text" id="id_libro" name="id_libro" placeholder="ISBN del libro" required>  
+                        <label for="titulo">Titulo del libro</label> 
+                        <input type="text" id="Titulo" name="Titulo" placeholder="Titulo del libro" required>
+                        <label for="Autor">Autor</label>
+                        <input type="text" id="Autor" name="Autor" placeholder="Autor del libro" required>
+                    </div>   
+                </div>
+                <div class="btnRow">
+                            <button type="submit">Enviar alerta</button>
+                </div>
+            </form>
+                <div class="btnRow">
+                    <button type="submit" onclick="crearPDF()">Generar recibo</button>
+                </div>
+
+            <div class="titulo"> Ver prestamos</div>
+            <lis ><lim> Codigo alumno</lim> <lim> Codigo profesor</lim><lim> Nombre </lim> <lim> Apelido paterno </lim> <lim> Apellido materno </lim> <libg> ISBN </libg> <lim> Fecha limite </lim> <lism> Multa </lism> </lis>
+            <div class="datos" id="contAdeudo">
+
+            </div>
+
+        
+            <a href="LandinUser.html">
+                <button class="salir">Regresar</button>
+            </a>
+        </div>
+        <script src="prestamosver.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+
+
+
+
+
+</body>
+</html>

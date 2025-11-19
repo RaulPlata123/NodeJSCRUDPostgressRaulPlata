@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title> Student Management System </title>
+</head>
+<body>
+  <h1> Student Management System </h1>
+    <p> Here, are the student details as below: </p>
+  <div id='students_list'></div>
+    <script>
+  // Fetch data via requests
+  fetch('/login')
+    .then(response => response.json())
+    .then(data => {
+    const studentList = data.map(
+      student => `<li> ID ${student.idUsuario} : ${student.usuario} - ${student.contrasena}</li>`
+    ).join('');
+    document.getElementById('students_list').innerHTML = `<ul>${studentList}</ul>`;
+  })
+    .catch(error => console.error('Error occurred:', error));
+  </script>
+</body>
+</html>
